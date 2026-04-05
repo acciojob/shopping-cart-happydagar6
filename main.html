@@ -1,16 +1,36 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="./styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
 
+    <h2>Shopping Cart</h2>
+
+    <div class="input-section">
+        <label for="item-name-input">Item Name:</label>
+        <input type="text" id="item-name-input" role="textbox" aria-label="Item Name" placeholder="e.g., Apple">
+        
+        <label for="item-price-input">Price:</label>
+        <input type="number" id="item-price-input" role="textbox" aria-label="Item Price" placeholder="e.g., 50" min="1">
+        
+        <button id="add" role="button" aria-label="Add Item to Cart">Add</button>
+    </div>
+
+    <br>
+
+    <table role="table" id="cart-table">
+        <tbody role="rowgroup" id="cart-body">
+            <tr role="row" id="total-row">
+                <td role="cell" class="total-label">Grand Total</td>
+                <td role="cell"><h3 id="total">0</h3></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script src="script.js"></script>
 </body>
-
 </html>
